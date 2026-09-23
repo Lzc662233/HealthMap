@@ -6,7 +6,7 @@
 ## 1. 获取代码
 
 ```bash
-git clone https://github.com/dolphinwesting248/HealthMap.git
+git clone https://github.com/Lzc662233/HealthMap.git
 cd HealthMap
 ```
 
@@ -20,7 +20,7 @@ git pull
 
 数据**不在 git 仓库里**（体积原因，已加入 `.gitignore`），全部放在 GitHub Release：
 
-**发布页**：https://github.com/dolphinwesting248/HealthMap/releases/tag/data-v1
+**发布页**：https://github.com/Lzc662233/HealthMap/releases/tag/data-v1
 
 | 附件 | 内容 | 大小 | 你需要吗 |
 |---|---|---|---|
@@ -36,10 +36,10 @@ git pull
 
 ```bash
 # 只下融合数据 + 清洗数据
-gh release download data-v1 -R dolphinwesting248/HealthMap -p "data_integrated.zip" -p "data_cleaned.zip"
+gh release download data-v1 -R Lzc662233/HealthMap -p "data_integrated.zip" -p "data_cleaned.zip"
 
 # 或全部下载
-gh release download data-v1 -R dolphinwesting248/HealthMap
+gh release download data-v1 -R Lzc662233/HealthMap
 ```
 
 ## 3. 放到正确位置
@@ -99,8 +99,11 @@ data/integrated/q3_equity/q3_equity_metrics.csv      # 年度公平性指标（1
 ## 5. 代码放哪里
 
 ```
-analysis/        # 分析脚本放这里（目前为空，等你来写）
-visualization/   # 出图脚本放这里（现有 data_lineage.py 是关联图）
+analysis/        # 分析脚本放这里
+  └──q1_environment_health/  # 不同的研究问题放在不同文件夹下
+  └──q2_healthcare_access
+  └──q3_equity
+visualization/   # 出图脚本放这里
 ```
 
 `analysis.md` 第五节列了 7 张建议的核心可视化及其数据来源，可直接照做。
