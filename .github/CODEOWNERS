@@ -1,12 +1,12 @@
 # ---------- 数据流程：采集 / 清洗 / 融合 ----------
-/crawler/                @dolphinwesting248 @westing2718
-/processing/             @dolphinwesting248 @westing2718
-/scripts/                @dolphinwesting248 @westing2718
+/crawler/                @Lzc662233
+/processing/             @Lzc662233
+/scripts/                @Lzc662233
 
 # ---------- 分析与可视化 ----------
-/analysis/               @dolphinwesting248 @westing2718
-/visualization/          @dolphinwesting248 @westing2718
+/analysis/               @Lzc662233
+/visualization/          @Lzc662233
 
 # ---------- 工程配置 ----------
-/requirements.txt        @dolphinwesting248 @westing2718
-/.github/                @dolphinwesting248 @westing2718
+/requirements.txt        @Lzc662233
+/.github/                @Lzc662233
